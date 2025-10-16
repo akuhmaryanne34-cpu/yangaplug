@@ -945,7 +945,7 @@ main section .robot script{
 
     main section .robot {
         flex: 1 1 50%;
-        height: auto;
+        height: 50vh;
         justify-content: flex-end;
          padding-right: 10px;
          max-width: 50%;
@@ -1142,3 +1142,4 @@ main section .robot script{
     margin: 0 0.6rem;
   }
 }
+
